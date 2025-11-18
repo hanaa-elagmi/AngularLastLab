@@ -1,0 +1,28 @@
+<div class="container mt-4">
+  <h2>Students</h2>
+  <button class="btn btn-primary mb-3" [routerLink]="['/students/add']">Add Student</button>
+  <table class="table table-bordered">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Age</th>
+        <th>Department ID</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let student of students">
+        <td>{{ student.id }}</td>
+        <td>{{ student.name }}</td>
+        <td>{{ student.age }}</td>
+        <td>{{ student.dept_Id }}</td>
+        <td>
+          <button class="btn btn-info btn-sm" [routerLink]="['/students/details', student.id]">Details</button>
+          <button class="btn btn-warning btn-sm" [routerLink]="['/students/edit', student.id]">Edit</button>
+          <button class="btn btn-danger btn-sm" (click)="deleteStudent(student.id)">Delete</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</div>

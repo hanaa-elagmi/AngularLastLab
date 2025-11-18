@@ -1,0 +1,18 @@
+<div class="container mt-4 w-50">
+  <h2>Add Student</h2>
+  <form (ngSubmit)="submit()">
+    <div class="mb-3">
+      <label>Name</label>
+      <input type="text" class="form-control" [(ngModel)]="student.name" name="name" required>
+    </div>
+    <div class="mb-3">
+      <label>Age</label>
+      <input type="number" class="form-control" [(ngModel)]="student.age" name="age" required>
+    </div>
+    <div class="mb-3">
+      <label>Department ID</label>
+      <input type="number" class="form-control" [(ngModel)]="student.dept_Id" name="dept_Id">
+    </div>
+    <button type="submit" class="btn btn-success">Add</button>
+  </form>
+</div>

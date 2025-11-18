@@ -1,0 +1,10 @@
+<div class="container mt-4 w-50">
+  <h3>Edit Department</h3>
+  <form (ngSubmit)="submit()">
+    <div class="mb-3">
+      <label for="name" class="form-label">Name</label>
+      <input type="text" class="form-control" [(ngModel)]="department.name" name="name" required>
+    </div>
+    <button class="btn btn-primary" type="submit">Update</button>
+  </form>
+</div>
